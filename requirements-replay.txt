@@ -1,0 +1,4 @@
+-r requirements.txt
+bitquery-pb2-kafka-package==0.2.36
+protobuf==7.36.2
+lz4==4.4.5

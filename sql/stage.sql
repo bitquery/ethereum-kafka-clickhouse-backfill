@@ -1,0 +1,5 @@
+TRUNCATE TABLE inflow_stage;
+
+INSERT INTO inflow_stage
+SELECT * FROM inflow_totals
+WHERE h BETWEEN 26634501 AND 26634510;

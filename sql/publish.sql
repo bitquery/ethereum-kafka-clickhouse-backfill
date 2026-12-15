@@ -1,0 +1,2 @@
+ALTER TABLE inflow_closed
+REPLACE PARTITION 2663450 FROM inflow_stage;
